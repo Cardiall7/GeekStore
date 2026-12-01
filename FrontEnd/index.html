@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GeekStore - colecionáveis, games e itens do universo geek.">
+  <title>GeekStore | Universo Geek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a href="#inicio" class="logo" id="logo">GEEKSTORE</a>
+
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#como-comprar">Como comprar</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a href="admin.html" class="btn btn--primario">Painel Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__texto">
+          <h1>Geek<br>Store</h1>
+          <p>
+            Olá! Somos a <strong>GeekStore</strong>, loja especializada em
+            <em>colecionáveis, games, mangás e periféricos</em> para quem vive
+            o universo <mark>geek</mark> de verdade.
+          </p>
+          <small>Novos produtos toda semana.</small>
+          <div class="hero__botoes">
+            <a href="#catalogo" class="btn btn--primario">Ver catálogo &#8595;</a>
+            <a href="#como-comprar" class="btn btn--contorno">Como comprar</a>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <span class="selo">&#127918; Universo Geek</span>
+          <div class="hero__arco">
+            <img src="img/banner.png" alt="Banner da GeekStore com colecionáveis, consoles e mangás">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="categorias">
+      <div class="container">
+        <h2>Categorias</h2>
+        <h3 class="subtitulo">Encontre o que combina com você</h3>
+        <ul class="categorias">
+          <li>Periféricos Gamer</li>
+          <li>Colecionáveis</li>
+          <li>Games e Consoles</li>
+          <li>Mangás e HQs</li>
+          <li>Roupas Geek</li>
+          <li>Hardware</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao secao--branca" id="como-comprar">
+      <div class="container">
+        <h2>Como comprar</h2>
+        <h3 class="subtitulo">Simples e rápido, em 5 passos</h3>
+        <ol class="passos">
+          <li>Navegue pelo catálogo e escolha seu produto.</li>
+          <li>Confira preço, marca, condição e estoque disponível.</li>
+          <li>Entre em contato conosco pelo e-mail ou WhatsApp.</li>
+          <li>Combine a forma de pagamento e o endereço de entrega.</li>
+          <li>Receba seu produto em casa e aproveite!</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao" id="catalogo">
+      <div class="container">
+        <h2>Catálogo de produtos</h2>
+        <h3 class="subtitulo">Carregado direto do nosso banco de dados</h3>
+        <p id="statusCatalogo" class="status-catalogo">Carregando produtos...</p>
+        <div id="gridProdutos" class="grid-produtos"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape__grid">
+      <div>
+        <p class="logo logo--claro">GEEKSTORE</p>
+        <p>Sua loja do universo geek.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>contato@geekstore.com.br</p>
+        <p>(15) 99999-9999</p>
+        <p>Sorocaba - SP</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <p><a href="admin.html">Painel administrativo</a></p>
+        <p><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </div>
+    <p class="rodape__copy">&copy; 2026 GeekStore. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

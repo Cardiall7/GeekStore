@@ -1,0 +1,19 @@
+{
+  "name": "geekstore-backend",
+  "version": "1.0.0",
+  "description": "API da loja GeekStore com Express e MySQL",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Cardiall7",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0"
+  }
+}
