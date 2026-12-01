@@ -17,6 +17,3 @@ COMO EXECUTAR
 2. Instale as dependências: npm install
 3. Configure o banco de dados executando o script SQL disponível na pasta do projeto.
 4. Inicie o servidor: npm start
-
-AUTOR
-Desenvolvido por Davi Cardeal (https://github.com/Cardiall7)
